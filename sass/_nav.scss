@@ -1,0 +1,35 @@
+nav{
+    padding: 30px 195px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 210px;
+    .links{
+        display: flex;
+        align-items: center;
+        gap: 35px;
+    }
+    h3{
+        font-family: Montserrat;
+font-weight: 700;
+font-size: 24px;
+color: white;
+line-height: 32px;
+letter-spacing: 0.1px;
+
+    }
+    .button{
+        display: flex;
+        align-items: center;
+        gap: 45px;
+        p{
+            font-family: Montserrat;
+font-weight: 700;
+font-size: 14px;
+color: white;
+line-height: 22px;
+letter-spacing: 0.2px;
+text-align: right;
+        }
+    }
+}

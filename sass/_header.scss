@@ -1,0 +1,64 @@
+header{
+    background-image: url(./headback.png);
+    width: 100%;
+    height: 843px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    overflow: hidden;
+    background-position: center;
+    .head{
+    padding: 186px;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+
+  .headtext{
+        gap: 40px;
+    flex-direction: column;
+}  
+}
+.ll{
+    margin-top: 40px;
+}
+.btn{
+    margin-top: 40px;
+}
+span{
+    font-family: Montserrat;
+font-weight: 700;
+font-size: 16px;
+color: #96BB7C;
+line-height: 24px;
+letter-spacing: 0.1px;
+
+}
+h1{
+    font-family: Montserrat;
+font-weight: 700;
+font-size: 58px;
+color: white;
+line-height: 80px;
+letter-spacing: 0.2px;
+text-align: center;
+
+}
+p{
+    font-family: Montserrat;
+font-weight: 400;
+font-size: 20px;
+color: white;
+line-height: 30px;
+letter-spacing: 0.2px;
+text-align: center;
+
+}
+}
+.filter img{
+ background-image: url(./filter\ sec-.svg);
+    width: 1510px;
+    height: 843px;
+z-index: -1;
+    position: absolute;
+}
+
